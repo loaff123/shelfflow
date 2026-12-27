@@ -1,6 +1,6 @@
 # ShelfFlow
 
-[简体中文](#简体中文)
+[Open ShelfFlow](https://loaff123.github.io/shelfflow/) · [简体中文](#简体中文)
 
 Removing shelf A4 from the example annex takes five direct transfers. The least disruptive layout for a two-year growth allowance moves 1,205 mm of books. It lasts 30 months. Planning for 31 months changes the assignment and raises the minimum to 1,815 mm.
 
