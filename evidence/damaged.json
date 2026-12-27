@@ -1,0 +1,247 @@
+{
+  "format": "ShelfFlow/1",
+  "releaseMM": 0,
+  "input": "shelf,A1,900,870\nrun,QA 01,190,10\nrun,QA 12,160,12\nrun,QA 24,145,8\nshelf,A2,900,870\nrun,QA 36,200,14\nrun,QA 48,180,10\nrun,QA 60,235,14\nrun,QA 72,190,15\nshelf,A3,900,870\nrun,QA 84,160,9\nrun,QB 10,180,18\nrun,QB 25,220,18\nshelf,A4,900,0\nrun,QB 40,165,13\nrun,QB 52,220,12\nrun,QB 64,180,10\nshelf,B1,900,865\nrun,QB 76,140,8\nrun,QB 88,210,14\nrun,QC 10,225,13\nshelf,B2,900,865\nrun,QC 24,190,10\nrun,QC 36,240,9\nrun,QC 48,215,15\nshelf,B3,900,865\nrun,QC 60,170,20\nrun,QC 72,160,13\nshelf,B4,900,865\nrun,QC 84,215,12\nrun,QC 96,215,10\n",
+  "plan": {
+    "months": 24,
+    "maxMonths": 44,
+    "feasible": true,
+    "dest": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    "moved": 1205,
+    "distance": 1205,
+    "moves": [
+      {
+        "from": 1,
+        "to": 0,
+        "start": 3,
+        "end": 4,
+        "mm": 200,
+        "freeAfter": 206
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "start": 10,
+        "end": 11,
+        "mm": 165,
+        "freeAfter": 175
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "start": 18,
+        "end": 19,
+        "mm": 215,
+        "freeAfter": 355
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "start": 15,
+        "end": 16,
+        "mm": 225,
+        "freeAfter": 245
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "start": 11,
+        "end": 13,
+        "mm": 400,
+        "freeAfter": 150
+      }
+    ],
+    "layoutMonths": 30,
+    "tight": [
+      2
+    ]
+  },
+  "first": {
+    "months": 24,
+    "maxMonths": 44,
+    "feasible": true,
+    "dest": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    "moved": 1365,
+    "distance": 1365,
+    "moves": [
+      {
+        "from": 1,
+        "to": 0,
+        "start": 3,
+        "end": 4,
+        "mm": 200,
+        "freeAfter": 205
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "start": 7,
+        "end": 8,
+        "mm": 160,
+        "freeAfter": 135
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "start": 10,
+        "end": 11,
+        "mm": 165,
+        "freeAfter": 335
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "start": 18,
+        "end": 19,
+        "mm": 215,
+        "freeAfter": 355
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "start": 15,
+        "end": 16,
+        "mm": 225,
+        "freeAfter": 245
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "start": 11,
+        "end": 13,
+        "mm": 400,
+        "freeAfter": 150
+      }
+    ],
+    "layoutMonths": 26,
+    "tight": [
+      1
+    ]
+  },
+  "near": {
+    "months": 24,
+    "maxMonths": 44,
+    "feasible": true,
+    "dest": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    "moved": 1805,
+    "distance": 1805,
+    "moves": [
+      {
+        "from": 6,
+        "to": 7,
+        "start": 20,
+        "end": 21,
+        "mm": 160,
+        "freeAfter": 310
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "start": 17,
+        "end": 19,
+        "mm": 455,
+        "freeAfter": 275
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "start": 14,
+        "end": 16,
+        "mm": 435,
+        "freeAfter": 275
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "start": 10,
+        "end": 13,
+        "mm": 565,
+        "freeAfter": 195
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "start": 6,
+        "end": 7,
+        "mm": 190,
+        "freeAfter": 150
+      }
+    ],
+    "layoutMonths": 24,
+    "tight": [
+      2
+    ]
+  }
+}

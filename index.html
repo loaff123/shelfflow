@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ShelfFlow · Library shift planner</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <div class="brand">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#164d45" />
+            <path
+              stroke="#fff8e4"
+              stroke-width="4"
+              d="M8 8v19m7-19v19m6-18 6 17"
+            />
+            <path
+              stroke="#e6ad69"
+              stroke-width="2"
+              d="M6 13h4m3 9h4m4-6 5-2"
+            /></svg
+          >ShelfFlow
+        </div>
+        <nav>
+          <button id="help" data-zh="使用指南">Field guide</button
+          ><button id="lang">简体中文</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="studio">
+      <div class="line" id="intro">
+        <div>
+          <div class="eyebrow" id="origin"></div>
+          <h1 data-zh="移架计划">Shelf shift plan</h1>
+        </div>
+        <div class="line actions">
+          <button id="edit" data-zh="编辑馆藏">Edit collection</button
+          ><button class="primary" id="sheet" data-zh="↓ 搬运单 CSV">
+            ↓ Move sheet
+          </button>
+        </div>
+      </div>
+      <section id="stats" aria-live="polite"></section>
+      <div id="columns">
+        <section id="map">
+          <div class="line">
+            <h2 data-zh="层板分布">Shelf map</h2>
+            <div class="switch">
+              <button id="before" data-zh="原状">Before</button
+              ><button id="after" data-zh="方案">After</button>
+            </div>
+          </div>
+          <div id="legend"></div>
+          <div id="frame"></div>
+          <div id="rows"></div>
+          <div class="line" id="pager" hidden>
+            <button id="prev" aria-label="−">←</button><span id="page"></span
+            ><button id="next" aria-label="+">→</button>
+          </div>
+          <div id="detail"></div>
+        </section>
+        <aside>
+          <section id="horizon">
+            <div class="line">
+              <label for="months" data-zh="增长预留期">Growth allowance</label>
+              <div>
+                <input
+                  type="number"
+                  min="0"
+                  max="240"
+                  step="1"
+                  id="months"
+                  value="24"
+                />
+                <span data-zh="个月">mo</span>
+              </div>
+            </div>
+            <input
+              id="slider"
+              type="range"
+              min="0"
+              max="240"
+              value="24"
+              aria-label="Months"
+            />
+            <div class="line">
+              <span data-zh="0 个月">0 mo</span><button id="max"></button
+              ><span data-zh="240 个月">240 mo</span>
+            </div>
+            <p id="life"></p>
+          </section>
+          <section id="queue">
+            <div class="line">
+              <h2 data-zh="搬运次序">Move order</h2>
+              <strong id="count"></strong>
+            </div>
+            <p id="hint"></p>
+            <button id="proposal" hidden></button>
+            <div id="moves"></div>
+            <p id="current" role="status"></p>
+            <div id="stepper" class="line">
+              <button id="back" data-zh="上一步">← Back</button
+              ><button id="step" class="primary"></button>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <section id="compare"></section>
+      <div class="line" id="downloads">
+        <span data-zh="仅在此浏览器计算，刷新将还原样例。"
+          >Calculated in this browser. Reload to reset the example.</span
+        >
+        <div class="actions">
+          <button id="list" data-zh="书段清单 CSV">Run list CSV</button
+          ><button id="export" data-zh="方案 JSON">Plan JSON</button>
+        </div>
+      </div>
+    </main>
+    <dialog id="guide" aria-labelledby="guideTitle">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+      </form>
+      <div id="copy"></div>
+    </dialog>
+    <dialog id="editor" aria-labelledby="editTitle">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+      </form>
+      <h2 id="editTitle" data-zh="编辑馆藏">Edit collection</h2>
+      <p
+        data-zh="从上到下按书架顺序输入。每个 shelf 下紧跟其当前书段。所有长度用整数毫米。"
+      >
+        List shelves in order. Follow each shelf with its current runs. Use
+        whole millimetres.
+      </p>
+      <div id="format"></div>
+      <button id="large" data-zh="载入扩架反例 · 150 层">
+        Load expansion example · 150 shelves
+      </button>
+      <label for="text" data-zh="测量数据 CSV">Measurement CSV</label
+      ><textarea id="text" spellcheck="false" wrap="off"></textarea>
+      <div class="line">
+        <label for="file" data-zh="导入 CSV">Import CSV</label
+        ><input type="file" id="file" accept=".csv,text/csv" />
+      </div>
+      <p
+        id="warning"
+        hidden
+        data-zh="草案会放宽原目标上限。请先检查保留空间是否可以减少，再应用。"
+      >
+        Draft with higher limits. Check that you can give up this reserved space
+        before applying.
+      </p>
+      <p id="message" role="status"></p>
+      <div class="actions">
+        <button id="reset" data-zh="载入样例">Load example</button
+        ><button id="csv" data-zh="保存 CSV">Save CSV</button
+        ><button id="apply" class="primary" data-zh="计算">Calculate</button>
+      </div>
+    </dialog>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

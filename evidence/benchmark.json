@@ -1,0 +1,2323 @@
+{
+  "node": "v24.22.3",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "linux",
+  "summary": {
+    "wins": 76,
+    "ties": 0,
+    "infeasible": 20,
+    "exactMM": 108515,
+    "firstMM": 2433197,
+    "nearMM": 185205,
+    "nearWins": 60,
+    "nearTies": 16
+  },
+  "stress": {
+    "first": {
+      "moved": 745277,
+      "distance": 129365828,
+      "ms": 18.619,
+      "feasible": true,
+      "maxMonths": 148,
+      "rssKiB": 42268
+    },
+    "near": {
+      "moved": 26694,
+      "distance": 26694,
+      "ms": 15.133,
+      "feasible": true,
+      "maxMonths": 148,
+      "rssKiB": 41980
+    },
+    "optimal": {
+      "moved": 19049,
+      "distance": 19049,
+      "ms": 193.197,
+      "feasible": true,
+      "maxMonths": 148,
+      "rssKiB": 58332
+    }
+  },
+  "paired": [
+    {
+      "seed": 501,
+      "months": 24,
+      "first": {
+        "moved": 31117,
+        "distance": 49795,
+        "ms": 2.585,
+        "feasible": true,
+        "maxMonths": 41
+      },
+      "near": {
+        "moved": 4874,
+        "distance": 4874,
+        "ms": 1.239,
+        "feasible": true,
+        "maxMonths": 41
+      },
+      "optimal": {
+        "moved": 2743,
+        "distance": 2743,
+        "ms": 3.918,
+        "feasible": true,
+        "maxMonths": 41
+      }
+    },
+    {
+      "seed": 502,
+      "months": 36,
+      "optimal": {
+        "moved": 2580,
+        "distance": 2580,
+        "ms": 1.137,
+        "feasible": true,
+        "maxMonths": 68
+      },
+      "near": {
+        "moved": 3811,
+        "distance": 3811,
+        "ms": 0.787,
+        "feasible": true,
+        "maxMonths": 68
+      },
+      "first": {
+        "moved": 33215,
+        "distance": 81826,
+        "ms": 0.407,
+        "feasible": true,
+        "maxMonths": 68
+      }
+    },
+    {
+      "seed": 503,
+      "months": 48,
+      "first": {
+        "moved": 32738,
+        "distance": 102770,
+        "ms": 0.266,
+        "feasible": true,
+        "maxMonths": 97
+      },
+      "near": {
+        "moved": 3881,
+        "distance": 3881,
+        "ms": 0.433,
+        "feasible": true,
+        "maxMonths": 97
+      },
+      "optimal": {
+        "moved": 1973,
+        "distance": 1973,
+        "ms": 1.406,
+        "feasible": true,
+        "maxMonths": 97
+      }
+    },
+    {
+      "seed": 504,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.815,
+        "feasible": true,
+        "maxMonths": 101
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.396,
+        "feasible": true,
+        "maxMonths": 101
+      },
+      "first": {
+        "moved": 34205,
+        "distance": 207727,
+        "ms": 0.176,
+        "feasible": true,
+        "maxMonths": 101
+      }
+    },
+    {
+      "seed": 505,
+      "months": 24,
+      "first": {
+        "ms": 0.13,
+        "feasible": false,
+        "maxMonths": 13
+      },
+      "near": {
+        "ms": 0.423,
+        "feasible": false,
+        "maxMonths": 13
+      },
+      "optimal": {
+        "ms": 0.107,
+        "feasible": false,
+        "maxMonths": 13
+      }
+    },
+    {
+      "seed": 506,
+      "months": 36,
+      "optimal": {
+        "moved": 5009,
+        "distance": 5009,
+        "ms": 0.707,
+        "feasible": true,
+        "maxMonths": 38
+      },
+      "near": {
+        "moved": 6463,
+        "distance": 6463,
+        "ms": 0.565,
+        "feasible": true,
+        "maxMonths": 38
+      },
+      "first": {
+        "moved": 8545,
+        "distance": 8545,
+        "ms": 0.152,
+        "feasible": true,
+        "maxMonths": 38
+      }
+    },
+    {
+      "seed": 507,
+      "months": 48,
+      "first": {
+        "moved": 32010,
+        "distance": 61710,
+        "ms": 0.187,
+        "feasible": true,
+        "maxMonths": 71
+      },
+      "near": {
+        "moved": 4050,
+        "distance": 4050,
+        "ms": 0.524,
+        "feasible": true,
+        "maxMonths": 71
+      },
+      "optimal": {
+        "moved": 1813,
+        "distance": 1813,
+        "ms": 0.374,
+        "feasible": true,
+        "maxMonths": 71
+      }
+    },
+    {
+      "seed": 508,
+      "months": 12,
+      "optimal": {
+        "moved": 863,
+        "distance": 863,
+        "ms": 0.516,
+        "feasible": true,
+        "maxMonths": 90
+      },
+      "near": {
+        "moved": 1154,
+        "distance": 1154,
+        "ms": 0.275,
+        "feasible": true,
+        "maxMonths": 90
+      },
+      "first": {
+        "moved": 33221,
+        "distance": 193839,
+        "ms": 0.198,
+        "feasible": true,
+        "maxMonths": 90
+      }
+    },
+    {
+      "seed": 509,
+      "months": 24,
+      "first": {
+        "moved": 34367,
+        "distance": 210840,
+        "ms": 0.178,
+        "feasible": true,
+        "maxMonths": 121
+      },
+      "near": {
+        "moved": 1629,
+        "distance": 1629,
+        "ms": 0.477,
+        "feasible": true,
+        "maxMonths": 121
+      },
+      "optimal": {
+        "moved": 927,
+        "distance": 927,
+        "ms": 1.038,
+        "feasible": true,
+        "maxMonths": 121
+      }
+    },
+    {
+      "seed": 510,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 1.217,
+        "feasible": true,
+        "maxMonths": 110
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.834,
+        "feasible": true,
+        "maxMonths": 110
+      },
+      "first": {
+        "moved": 33914,
+        "distance": 163282,
+        "ms": 0.549,
+        "feasible": true,
+        "maxMonths": 110
+      }
+    },
+    {
+      "seed": 511,
+      "months": 48,
+      "first": {
+        "ms": 0.176,
+        "feasible": false,
+        "maxMonths": 39
+      },
+      "near": {
+        "ms": 0.17,
+        "feasible": false,
+        "maxMonths": 39
+      },
+      "optimal": {
+        "ms": 0.209,
+        "feasible": false,
+        "maxMonths": 39
+      }
+    },
+    {
+      "seed": 512,
+      "months": 12,
+      "optimal": {
+        "moved": 1435,
+        "distance": 1435,
+        "ms": 0.606,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "near": {
+        "moved": 2556,
+        "distance": 2556,
+        "ms": 0.285,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "first": {
+        "moved": 33788,
+        "distance": 136600,
+        "ms": 0.331,
+        "feasible": true,
+        "maxMonths": 66
+      }
+    },
+    {
+      "seed": 513,
+      "months": 24,
+      "first": {
+        "moved": 34620,
+        "distance": 167946,
+        "ms": 0.638,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "near": {
+        "moved": 1948,
+        "distance": 1948,
+        "ms": 0.215,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "optimal": {
+        "moved": 1364,
+        "distance": 1364,
+        "ms": 0.636,
+        "feasible": true,
+        "maxMonths": 94
+      }
+    },
+    {
+      "seed": 514,
+      "months": 36,
+      "optimal": {
+        "moved": 1130,
+        "distance": 1130,
+        "ms": 0.687,
+        "feasible": true,
+        "maxMonths": 126
+      },
+      "near": {
+        "moved": 1827,
+        "distance": 1827,
+        "ms": 0.131,
+        "feasible": true,
+        "maxMonths": 126
+      },
+      "first": {
+        "moved": 34345,
+        "distance": 185590,
+        "ms": 0.125,
+        "feasible": true,
+        "maxMonths": 126
+      }
+    },
+    {
+      "seed": 515,
+      "months": 48,
+      "first": {
+        "ms": 0.109,
+        "feasible": false,
+        "maxMonths": 12
+      },
+      "near": {
+        "ms": 0.272,
+        "feasible": false,
+        "maxMonths": 12
+      },
+      "optimal": {
+        "ms": 0.101,
+        "feasible": false,
+        "maxMonths": 12
+      }
+    },
+    {
+      "seed": 516,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.367,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.143,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "first": {
+        "moved": 34256,
+        "distance": 201772,
+        "ms": 0.125,
+        "feasible": true,
+        "maxMonths": 108
+      }
+    },
+    {
+      "seed": 517,
+      "months": 24,
+      "first": {
+        "moved": 32855,
+        "distance": 107687,
+        "ms": 0.132,
+        "feasible": true,
+        "maxMonths": 63
+      },
+      "near": {
+        "moved": 3420,
+        "distance": 3420,
+        "ms": 0.142,
+        "feasible": true,
+        "maxMonths": 63
+      },
+      "optimal": {
+        "moved": 1807,
+        "distance": 1807,
+        "ms": 0.34,
+        "feasible": true,
+        "maxMonths": 63
+      }
+    },
+    {
+      "seed": 518,
+      "months": 36,
+      "optimal": {
+        "moved": 1247,
+        "distance": 1247,
+        "ms": 0.376,
+        "feasible": true,
+        "maxMonths": 97
+      },
+      "near": {
+        "moved": 2042,
+        "distance": 2042,
+        "ms": 0.159,
+        "feasible": true,
+        "maxMonths": 97
+      },
+      "first": {
+        "moved": 34003,
+        "distance": 141900,
+        "ms": 0.126,
+        "feasible": true,
+        "maxMonths": 97
+      }
+    },
+    {
+      "seed": 519,
+      "months": 48,
+      "first": {
+        "moved": 33323,
+        "distance": 156035,
+        "ms": 0.13,
+        "feasible": true,
+        "maxMonths": 120
+      },
+      "near": {
+        "moved": 2170,
+        "distance": 2170,
+        "ms": 0.117,
+        "feasible": true,
+        "maxMonths": 120
+      },
+      "optimal": {
+        "moved": 1101,
+        "distance": 1101,
+        "ms": 0.37,
+        "feasible": true,
+        "maxMonths": 120
+      }
+    },
+    {
+      "seed": 520,
+      "months": 12,
+      "optimal": {
+        "ms": 0.107,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "near": {
+        "ms": 0.256,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "first": {
+        "ms": 0.099,
+        "feasible": false,
+        "maxMonths": 11
+      }
+    },
+    {
+      "seed": 521,
+      "months": 24,
+      "first": {
+        "moved": 30550,
+        "distance": 49523,
+        "ms": 0.13,
+        "feasible": true,
+        "maxMonths": 44
+      },
+      "near": {
+        "moved": 4425,
+        "distance": 4425,
+        "ms": 0.116,
+        "feasible": true,
+        "maxMonths": 44
+      },
+      "optimal": {
+        "moved": 1955,
+        "distance": 1955,
+        "ms": 0.332,
+        "feasible": true,
+        "maxMonths": 44
+      }
+    },
+    {
+      "seed": 522,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.341,
+        "feasible": true,
+        "maxMonths": 102
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.116,
+        "feasible": true,
+        "maxMonths": 102
+      },
+      "first": {
+        "moved": 33644,
+        "distance": 150580,
+        "ms": 0.282,
+        "feasible": true,
+        "maxMonths": 102
+      }
+    },
+    {
+      "seed": 523,
+      "months": 48,
+      "first": {
+        "moved": 33010,
+        "distance": 106060,
+        "ms": 0.137,
+        "feasible": true,
+        "maxMonths": 91
+      },
+      "near": {
+        "moved": 3369,
+        "distance": 3451,
+        "ms": 0.119,
+        "feasible": true,
+        "maxMonths": 91
+      },
+      "optimal": {
+        "moved": 1972,
+        "distance": 1972,
+        "ms": 0.33,
+        "feasible": true,
+        "maxMonths": 91
+      }
+    },
+    {
+      "seed": 524,
+      "months": 12,
+      "optimal": {
+        "moved": 1056,
+        "distance": 1056,
+        "ms": 0.431,
+        "feasible": true,
+        "maxMonths": 118
+      },
+      "near": {
+        "moved": 1427,
+        "distance": 1427,
+        "ms": 0.117,
+        "feasible": true,
+        "maxMonths": 118
+      },
+      "first": {
+        "moved": 35457,
+        "distance": 244048,
+        "ms": 0.125,
+        "feasible": true,
+        "maxMonths": 118
+      }
+    },
+    {
+      "seed": 525,
+      "months": 24,
+      "first": {
+        "ms": 0.104,
+        "feasible": false,
+        "maxMonths": 16
+      },
+      "near": {
+        "ms": 1.061,
+        "feasible": false,
+        "maxMonths": 16
+      },
+      "optimal": {
+        "ms": 0.102,
+        "feasible": false,
+        "maxMonths": 16
+      }
+    },
+    {
+      "seed": 526,
+      "months": 36,
+      "optimal": {
+        "moved": 4310,
+        "distance": 4310,
+        "ms": 0.355,
+        "feasible": true,
+        "maxMonths": 44
+      },
+      "near": {
+        "moved": 8545,
+        "distance": 8545,
+        "ms": 0.153,
+        "feasible": true,
+        "maxMonths": 44
+      },
+      "first": {
+        "moved": 19295,
+        "distance": 19415,
+        "ms": 0.119,
+        "feasible": true,
+        "maxMonths": 44
+      }
+    },
+    {
+      "seed": 527,
+      "months": 48,
+      "first": {
+        "moved": 30331,
+        "distance": 48776,
+        "ms": 0.127,
+        "feasible": true,
+        "maxMonths": 67
+      },
+      "near": {
+        "moved": 4548,
+        "distance": 4548,
+        "ms": 0.118,
+        "feasible": true,
+        "maxMonths": 67
+      },
+      "optimal": {
+        "moved": 2350,
+        "distance": 2350,
+        "ms": 0.327,
+        "feasible": true,
+        "maxMonths": 67
+      }
+    },
+    {
+      "seed": 528,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.364,
+        "feasible": true,
+        "maxMonths": 107
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.161,
+        "feasible": true,
+        "maxMonths": 107
+      },
+      "first": {
+        "moved": 33404,
+        "distance": 206382,
+        "ms": 0.17,
+        "feasible": true,
+        "maxMonths": 107
+      }
+    },
+    {
+      "seed": 529,
+      "months": 24,
+      "first": {
+        "moved": 34159,
+        "distance": 212863,
+        "ms": 0.131,
+        "feasible": true,
+        "maxMonths": 124
+      },
+      "near": {
+        "moved": 1097,
+        "distance": 1097,
+        "ms": 0.142,
+        "feasible": true,
+        "maxMonths": 124
+      },
+      "optimal": {
+        "moved": 718,
+        "distance": 718,
+        "ms": 0.419,
+        "feasible": true,
+        "maxMonths": 124
+      }
+    },
+    {
+      "seed": 530,
+      "months": 36,
+      "optimal": {
+        "ms": 0.127,
+        "feasible": false,
+        "maxMonths": 15
+      },
+      "near": {
+        "ms": 0.29,
+        "feasible": false,
+        "maxMonths": 15
+      },
+      "first": {
+        "ms": 0.1,
+        "feasible": false,
+        "maxMonths": 15
+      }
+    },
+    {
+      "seed": 531,
+      "months": 48,
+      "first": {
+        "ms": 0.103,
+        "feasible": false,
+        "maxMonths": 39
+      },
+      "near": {
+        "ms": 0.096,
+        "feasible": false,
+        "maxMonths": 39
+      },
+      "optimal": {
+        "ms": 0.095,
+        "feasible": false,
+        "maxMonths": 39
+      }
+    },
+    {
+      "seed": 532,
+      "months": 12,
+      "optimal": {
+        "moved": 845,
+        "distance": 845,
+        "ms": 0.415,
+        "feasible": true,
+        "maxMonths": 71
+      },
+      "near": {
+        "moved": 1270,
+        "distance": 1270,
+        "ms": 0.12,
+        "feasible": true,
+        "maxMonths": 71
+      },
+      "first": {
+        "moved": 33744,
+        "distance": 141723,
+        "ms": 0.122,
+        "feasible": true,
+        "maxMonths": 71
+      }
+    },
+    {
+      "seed": 533,
+      "months": 24,
+      "first": {
+        "moved": 33378,
+        "distance": 163458,
+        "ms": 0.354,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "near": {
+        "moved": 2386,
+        "distance": 2386,
+        "ms": 0.124,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "optimal": {
+        "moved": 1282,
+        "distance": 1282,
+        "ms": 0.34,
+        "feasible": true,
+        "maxMonths": 94
+      }
+    },
+    {
+      "seed": 534,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.378,
+        "feasible": true,
+        "maxMonths": 100
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.191,
+        "feasible": true,
+        "maxMonths": 100
+      },
+      "first": {
+        "moved": 34658,
+        "distance": 153414,
+        "ms": 0.242,
+        "feasible": true,
+        "maxMonths": 100
+      }
+    },
+    {
+      "seed": 535,
+      "months": 48,
+      "first": {
+        "ms": 0.108,
+        "feasible": false,
+        "maxMonths": 13
+      },
+      "near": {
+        "ms": 0.095,
+        "feasible": false,
+        "maxMonths": 13
+      },
+      "optimal": {
+        "ms": 0.266,
+        "feasible": false,
+        "maxMonths": 13
+      }
+    },
+    {
+      "seed": 536,
+      "months": 12,
+      "optimal": {
+        "moved": 1641,
+        "distance": 1641,
+        "ms": 0.337,
+        "feasible": true,
+        "maxMonths": 38
+      },
+      "near": {
+        "moved": 3019,
+        "distance": 3019,
+        "ms": 0.116,
+        "feasible": true,
+        "maxMonths": 38
+      },
+      "first": {
+        "moved": 31960,
+        "distance": 76708,
+        "ms": 0.121,
+        "feasible": true,
+        "maxMonths": 38
+      }
+    },
+    {
+      "seed": 537,
+      "months": 24,
+      "first": {
+        "moved": 33043,
+        "distance": 115143,
+        "ms": 0.128,
+        "feasible": true,
+        "maxMonths": 70
+      },
+      "near": {
+        "moved": 2553,
+        "distance": 2553,
+        "ms": 0.136,
+        "feasible": true,
+        "maxMonths": 70
+      },
+      "optimal": {
+        "moved": 1406,
+        "distance": 1406,
+        "ms": 0.322,
+        "feasible": true,
+        "maxMonths": 70
+      }
+    },
+    {
+      "seed": 538,
+      "months": 36,
+      "optimal": {
+        "moved": 1332,
+        "distance": 1332,
+        "ms": 0.463,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "near": {
+        "moved": 2300,
+        "distance": 2300,
+        "ms": 0.132,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "first": {
+        "moved": 33989,
+        "distance": 136850,
+        "ms": 0.122,
+        "feasible": true,
+        "maxMonths": 93
+      }
+    },
+    {
+      "seed": 539,
+      "months": 48,
+      "first": {
+        "moved": 33308,
+        "distance": 169273,
+        "ms": 0.131,
+        "feasible": true,
+        "maxMonths": 127
+      },
+      "near": {
+        "moved": 1283,
+        "distance": 1283,
+        "ms": 0.111,
+        "feasible": true,
+        "maxMonths": 127
+      },
+      "optimal": {
+        "moved": 744,
+        "distance": 744,
+        "ms": 0.519,
+        "feasible": true,
+        "maxMonths": 127
+      }
+    },
+    {
+      "seed": 540,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.387,
+        "feasible": true,
+        "maxMonths": 105
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.081,
+        "feasible": true,
+        "maxMonths": 105
+      },
+      "first": {
+        "moved": 34010,
+        "distance": 212217,
+        "ms": 0.088,
+        "feasible": true,
+        "maxMonths": 105
+      }
+    },
+    {
+      "seed": 541,
+      "months": 24,
+      "first": {
+        "moved": 31710,
+        "distance": 55639,
+        "ms": 0.265,
+        "feasible": true,
+        "maxMonths": 43
+      },
+      "near": {
+        "moved": 5402,
+        "distance": 5402,
+        "ms": 0.082,
+        "feasible": true,
+        "maxMonths": 43
+      },
+      "optimal": {
+        "moved": 2325,
+        "distance": 2325,
+        "ms": 0.271,
+        "feasible": true,
+        "maxMonths": 43
+      }
+    },
+    {
+      "seed": 542,
+      "months": 36,
+      "optimal": {
+        "moved": 3001,
+        "distance": 3001,
+        "ms": 0.291,
+        "feasible": true,
+        "maxMonths": 64
+      },
+      "near": {
+        "moved": 5211,
+        "distance": 5211,
+        "ms": 0.082,
+        "feasible": true,
+        "maxMonths": 64
+      },
+      "first": {
+        "moved": 32130,
+        "distance": 73955,
+        "ms": 0.081,
+        "feasible": true,
+        "maxMonths": 64
+      }
+    },
+    {
+      "seed": 543,
+      "months": 48,
+      "first": {
+        "moved": 33438,
+        "distance": 106582,
+        "ms": 0.095,
+        "feasible": true,
+        "maxMonths": 90
+      },
+      "near": {
+        "moved": 2844,
+        "distance": 2844,
+        "ms": 0.079,
+        "feasible": true,
+        "maxMonths": 90
+      },
+      "optimal": {
+        "moved": 1830,
+        "distance": 1830,
+        "ms": 0.322,
+        "feasible": true,
+        "maxMonths": 90
+      }
+    },
+    {
+      "seed": 544,
+      "months": 12,
+      "optimal": {
+        "moved": 785,
+        "distance": 785,
+        "ms": 0.335,
+        "feasible": true,
+        "maxMonths": 124
+      },
+      "near": {
+        "moved": 1090,
+        "distance": 1090,
+        "ms": 0.111,
+        "feasible": true,
+        "maxMonths": 124
+      },
+      "first": {
+        "moved": 34313,
+        "distance": 245499,
+        "ms": 0.092,
+        "feasible": true,
+        "maxMonths": 124
+      }
+    },
+    {
+      "seed": 545,
+      "months": 24,
+      "first": {
+        "ms": 0.073,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "near": {
+        "ms": 0.065,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "optimal": {
+        "ms": 0.149,
+        "feasible": false,
+        "maxMonths": 11
+      }
+    },
+    {
+      "seed": 546,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.39,
+        "feasible": true,
+        "maxMonths": 105
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.106,
+        "feasible": true,
+        "maxMonths": 105
+      },
+      "first": {
+        "moved": 33132,
+        "distance": 159617,
+        "ms": 0.089,
+        "feasible": true,
+        "maxMonths": 105
+      }
+    },
+    {
+      "seed": 547,
+      "months": 48,
+      "first": {
+        "moved": 32641,
+        "distance": 60440,
+        "ms": 0.1,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "near": {
+        "moved": 7056,
+        "distance": 7244,
+        "ms": 0.087,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "optimal": {
+        "moved": 3201,
+        "distance": 3201,
+        "ms": 0.277,
+        "feasible": true,
+        "maxMonths": 66
+      }
+    },
+    {
+      "seed": 548,
+      "months": 12,
+      "optimal": {
+        "moved": 838,
+        "distance": 838,
+        "ms": 0.317,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "near": {
+        "moved": 1337,
+        "distance": 1337,
+        "ms": 0.082,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "first": {
+        "moved": 33983,
+        "distance": 193653,
+        "ms": 0.087,
+        "feasible": true,
+        "maxMonths": 94
+      }
+    },
+    {
+      "seed": 549,
+      "months": 24,
+      "first": {
+        "moved": 33940,
+        "distance": 212664,
+        "ms": 0.169,
+        "feasible": true,
+        "maxMonths": 121
+      },
+      "near": {
+        "moved": 1566,
+        "distance": 1566,
+        "ms": 0.085,
+        "feasible": true,
+        "maxMonths": 121
+      },
+      "optimal": {
+        "moved": 1145,
+        "distance": 1145,
+        "ms": 0.34,
+        "feasible": true,
+        "maxMonths": 121
+      }
+    },
+    {
+      "seed": 550,
+      "months": 36,
+      "optimal": {
+        "ms": 0.071,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "near": {
+        "ms": 0.258,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "first": {
+        "ms": 0.063,
+        "feasible": false,
+        "maxMonths": 11
+      }
+    },
+    {
+      "seed": 551,
+      "months": 48,
+      "first": {
+        "ms": 0.155,
+        "feasible": false,
+        "maxMonths": 40
+      },
+      "near": {
+        "ms": 0.062,
+        "feasible": false,
+        "maxMonths": 40
+      },
+      "optimal": {
+        "ms": 0.057,
+        "feasible": false,
+        "maxMonths": 40
+      }
+    },
+    {
+      "seed": 552,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.331,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.084,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "first": {
+        "moved": 33933,
+        "distance": 207322,
+        "ms": 0.171,
+        "feasible": true,
+        "maxMonths": 108
+      }
+    },
+    {
+      "seed": 553,
+      "months": 24,
+      "first": {
+        "moved": 34506,
+        "distance": 164520,
+        "ms": 0.299,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "near": {
+        "moved": 2050,
+        "distance": 2050,
+        "ms": 0.085,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "optimal": {
+        "moved": 1241,
+        "distance": 1241,
+        "ms": 0.353,
+        "feasible": true,
+        "maxMonths": 93
+      }
+    },
+    {
+      "seed": 554,
+      "months": 36,
+      "optimal": {
+        "moved": 1189,
+        "distance": 1189,
+        "ms": 0.313,
+        "feasible": true,
+        "maxMonths": 118
+      },
+      "near": {
+        "moved": 2087,
+        "distance": 2087,
+        "ms": 0.12,
+        "feasible": true,
+        "maxMonths": 118
+      },
+      "first": {
+        "moved": 34771,
+        "distance": 187691,
+        "ms": 0.09,
+        "feasible": true,
+        "maxMonths": 118
+      }
+    },
+    {
+      "seed": 555,
+      "months": 48,
+      "first": {
+        "ms": 0.072,
+        "feasible": false,
+        "maxMonths": 13
+      },
+      "near": {
+        "ms": 0.276,
+        "feasible": false,
+        "maxMonths": 13
+      },
+      "optimal": {
+        "ms": 0.108,
+        "feasible": false,
+        "maxMonths": 13
+      }
+    },
+    {
+      "seed": 556,
+      "months": 12,
+      "optimal": {
+        "moved": 2389,
+        "distance": 2389,
+        "ms": 0.528,
+        "feasible": true,
+        "maxMonths": 40
+      },
+      "near": {
+        "moved": 4589,
+        "distance": 4589,
+        "ms": 0.088,
+        "feasible": true,
+        "maxMonths": 40
+      },
+      "first": {
+        "moved": 32686,
+        "distance": 86152,
+        "ms": 0.091,
+        "feasible": true,
+        "maxMonths": 40
+      }
+    },
+    {
+      "seed": 557,
+      "months": 24,
+      "first": {
+        "moved": 32846,
+        "distance": 103803,
+        "ms": 0.132,
+        "feasible": true,
+        "maxMonths": 68
+      },
+      "near": {
+        "moved": 3090,
+        "distance": 3090,
+        "ms": 0.083,
+        "feasible": true,
+        "maxMonths": 68
+      },
+      "optimal": {
+        "moved": 1871,
+        "distance": 1871,
+        "ms": 0.308,
+        "feasible": true,
+        "maxMonths": 68
+      }
+    },
+    {
+      "seed": 558,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.306,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.082,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "first": {
+        "moved": 34397,
+        "distance": 163799,
+        "ms": 0.088,
+        "feasible": true,
+        "maxMonths": 108
+      }
+    },
+    {
+      "seed": 559,
+      "months": 48,
+      "first": {
+        "moved": 33213,
+        "distance": 146263,
+        "ms": 0.097,
+        "feasible": true,
+        "maxMonths": 112
+      },
+      "near": {
+        "moved": 2009,
+        "distance": 2009,
+        "ms": 0.084,
+        "feasible": true,
+        "maxMonths": 112
+      },
+      "optimal": {
+        "moved": 1186,
+        "distance": 1186,
+        "ms": 0.358,
+        "feasible": true,
+        "maxMonths": 112
+      }
+    },
+    {
+      "seed": 560,
+      "months": 12,
+      "optimal": {
+        "ms": 0.074,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "near": {
+        "ms": 0.585,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "first": {
+        "ms": 0.104,
+        "feasible": false,
+        "maxMonths": 11
+      }
+    },
+    {
+      "seed": 561,
+      "months": 24,
+      "first": {
+        "moved": 31392,
+        "distance": 57603,
+        "ms": 0.206,
+        "feasible": true,
+        "maxMonths": 49
+      },
+      "near": {
+        "moved": 5030,
+        "distance": 5105,
+        "ms": 0.115,
+        "feasible": true,
+        "maxMonths": 49
+      },
+      "optimal": {
+        "moved": 2595,
+        "distance": 2595,
+        "ms": 0.388,
+        "feasible": true,
+        "maxMonths": 49
+      }
+    },
+    {
+      "seed": 562,
+      "months": 36,
+      "optimal": {
+        "moved": 1269,
+        "distance": 1269,
+        "ms": 0.368,
+        "feasible": true,
+        "maxMonths": 69
+      },
+      "near": {
+        "moved": 2381,
+        "distance": 2381,
+        "ms": 0.144,
+        "feasible": true,
+        "maxMonths": 69
+      },
+      "first": {
+        "moved": 32491,
+        "distance": 87576,
+        "ms": 0.138,
+        "feasible": true,
+        "maxMonths": 69
+      }
+    },
+    {
+      "seed": 563,
+      "months": 48,
+      "first": {
+        "moved": 32741,
+        "distance": 98250,
+        "ms": 0.142,
+        "feasible": true,
+        "maxMonths": 89
+      },
+      "near": {
+        "moved": 2460,
+        "distance": 2460,
+        "ms": 0.138,
+        "feasible": true,
+        "maxMonths": 89
+      },
+      "optimal": {
+        "moved": 1435,
+        "distance": 1435,
+        "ms": 0.337,
+        "feasible": true,
+        "maxMonths": 89
+      }
+    },
+    {
+      "seed": 564,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.351,
+        "feasible": true,
+        "maxMonths": 102
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.16,
+        "feasible": true,
+        "maxMonths": 102
+      },
+      "first": {
+        "moved": 34026,
+        "distance": 204475,
+        "ms": 0.185,
+        "feasible": true,
+        "maxMonths": 102
+      }
+    },
+    {
+      "seed": 565,
+      "months": 24,
+      "first": {
+        "ms": 0.309,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "near": {
+        "ms": 0.338,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "optimal": {
+        "ms": 0.066,
+        "feasible": false,
+        "maxMonths": 11
+      }
+    },
+    {
+      "seed": 566,
+      "months": 36,
+      "optimal": {
+        "moved": 4356,
+        "distance": 4356,
+        "ms": 0.321,
+        "feasible": true,
+        "maxMonths": 43
+      },
+      "near": {
+        "moved": 6381,
+        "distance": 6381,
+        "ms": 0.145,
+        "feasible": true,
+        "maxMonths": 43
+      },
+      "first": {
+        "moved": 20922,
+        "distance": 21502,
+        "ms": 0.091,
+        "feasible": true,
+        "maxMonths": 43
+      }
+    },
+    {
+      "seed": 567,
+      "months": 48,
+      "first": {
+        "moved": 30707,
+        "distance": 46639,
+        "ms": 0.097,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "near": {
+        "moved": 5185,
+        "distance": 5185,
+        "ms": 0.18,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "optimal": {
+        "moved": 2227,
+        "distance": 2227,
+        "ms": 0.401,
+        "feasible": true,
+        "maxMonths": 66
+      }
+    },
+    {
+      "seed": 568,
+      "months": 12,
+      "optimal": {
+        "moved": 812,
+        "distance": 812,
+        "ms": 0.337,
+        "feasible": true,
+        "maxMonths": 100
+      },
+      "near": {
+        "moved": 1154,
+        "distance": 1154,
+        "ms": 0.125,
+        "feasible": true,
+        "maxMonths": 100
+      },
+      "first": {
+        "moved": 33772,
+        "distance": 194205,
+        "ms": 0.088,
+        "feasible": true,
+        "maxMonths": 100
+      }
+    },
+    {
+      "seed": 569,
+      "months": 24,
+      "first": {
+        "moved": 34024,
+        "distance": 207904,
+        "ms": 0.101,
+        "feasible": true,
+        "maxMonths": 122
+      },
+      "near": {
+        "moved": 1702,
+        "distance": 1702,
+        "ms": 0.083,
+        "feasible": true,
+        "maxMonths": 122
+      },
+      "optimal": {
+        "moved": 1080,
+        "distance": 1080,
+        "ms": 0.325,
+        "feasible": true,
+        "maxMonths": 122
+      }
+    },
+    {
+      "seed": 570,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.554,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.21,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "first": {
+        "moved": 33329,
+        "distance": 159864,
+        "ms": 0.144,
+        "feasible": true,
+        "maxMonths": 108
+      }
+    },
+    {
+      "seed": 571,
+      "months": 48,
+      "first": {
+        "ms": 0.073,
+        "feasible": false,
+        "maxMonths": 39
+      },
+      "near": {
+        "ms": 0.064,
+        "feasible": false,
+        "maxMonths": 39
+      },
+      "optimal": {
+        "ms": 0.061,
+        "feasible": false,
+        "maxMonths": 39
+      }
+    },
+    {
+      "seed": 572,
+      "months": 12,
+      "optimal": {
+        "moved": 1230,
+        "distance": 1230,
+        "ms": 0.302,
+        "feasible": true,
+        "maxMonths": 68
+      },
+      "near": {
+        "moved": 1937,
+        "distance": 1937,
+        "ms": 0.083,
+        "feasible": true,
+        "maxMonths": 68
+      },
+      "first": {
+        "moved": 33212,
+        "distance": 135608,
+        "ms": 0.084,
+        "feasible": true,
+        "maxMonths": 68
+      }
+    },
+    {
+      "seed": 573,
+      "months": 24,
+      "first": {
+        "moved": 33447,
+        "distance": 156386,
+        "ms": 0.147,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "near": {
+        "moved": 1820,
+        "distance": 1820,
+        "ms": 0.081,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "optimal": {
+        "moved": 1142,
+        "distance": 1142,
+        "ms": 0.528,
+        "feasible": true,
+        "maxMonths": 93
+      }
+    },
+    {
+      "seed": 574,
+      "months": 36,
+      "optimal": {
+        "moved": 1041,
+        "distance": 1041,
+        "ms": 0.366,
+        "feasible": true,
+        "maxMonths": 122
+      },
+      "near": {
+        "moved": 1556,
+        "distance": 1556,
+        "ms": 0.182,
+        "feasible": true,
+        "maxMonths": 122
+      },
+      "first": {
+        "moved": 34230,
+        "distance": 188275,
+        "ms": 0.331,
+        "feasible": true,
+        "maxMonths": 122
+      }
+    },
+    {
+      "seed": 575,
+      "months": 48,
+      "first": {
+        "ms": 0.075,
+        "feasible": false,
+        "maxMonths": 16
+      },
+      "near": {
+        "ms": 0.187,
+        "feasible": false,
+        "maxMonths": 16
+      },
+      "optimal": {
+        "ms": 0.111,
+        "feasible": false,
+        "maxMonths": 16
+      }
+    },
+    {
+      "seed": 576,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.339,
+        "feasible": true,
+        "maxMonths": 105
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.086,
+        "feasible": true,
+        "maxMonths": 105
+      },
+      "first": {
+        "moved": 33788,
+        "distance": 209016,
+        "ms": 0.184,
+        "feasible": true,
+        "maxMonths": 105
+      }
+    },
+    {
+      "seed": 577,
+      "months": 24,
+      "first": {
+        "moved": 33277,
+        "distance": 112145,
+        "ms": 0.127,
+        "feasible": true,
+        "maxMonths": 70
+      },
+      "near": {
+        "moved": 1908,
+        "distance": 1908,
+        "ms": 0.13,
+        "feasible": true,
+        "maxMonths": 70
+      },
+      "optimal": {
+        "moved": 1319,
+        "distance": 1319,
+        "ms": 0.44,
+        "feasible": true,
+        "maxMonths": 70
+      }
+    },
+    {
+      "seed": 578,
+      "months": 36,
+      "optimal": {
+        "moved": 1432,
+        "distance": 1432,
+        "ms": 0.507,
+        "feasible": true,
+        "maxMonths": 96
+      },
+      "near": {
+        "moved": 2430,
+        "distance": 2430,
+        "ms": 0.143,
+        "feasible": true,
+        "maxMonths": 96
+      },
+      "first": {
+        "moved": 34093,
+        "distance": 145770,
+        "ms": 0.155,
+        "feasible": true,
+        "maxMonths": 96
+      }
+    },
+    {
+      "seed": 579,
+      "months": 48,
+      "first": {
+        "moved": 34329,
+        "distance": 165180,
+        "ms": 0.164,
+        "feasible": true,
+        "maxMonths": 123
+      },
+      "near": {
+        "moved": 1710,
+        "distance": 1710,
+        "ms": 1.219,
+        "feasible": true,
+        "maxMonths": 123
+      },
+      "optimal": {
+        "moved": 1051,
+        "distance": 1051,
+        "ms": 0.334,
+        "feasible": true,
+        "maxMonths": 123
+      }
+    },
+    {
+      "seed": 580,
+      "months": 12,
+      "optimal": {
+        "moved": 4442,
+        "distance": 4442,
+        "ms": 0.314,
+        "feasible": true,
+        "maxMonths": 15
+      },
+      "near": {
+        "moved": 4958,
+        "distance": 4958,
+        "ms": 0.115,
+        "feasible": true,
+        "maxMonths": 15
+      },
+      "first": {
+        "moved": 10901,
+        "distance": 10901,
+        "ms": 0.08,
+        "feasible": true,
+        "maxMonths": 15
+      }
+    },
+    {
+      "seed": 581,
+      "months": 24,
+      "first": {
+        "moved": 28907,
+        "distance": 41650,
+        "ms": 0.22,
+        "feasible": true,
+        "maxMonths": 38
+      },
+      "near": {
+        "moved": 4600,
+        "distance": 4600,
+        "ms": 2.305,
+        "feasible": true,
+        "maxMonths": 38
+      },
+      "optimal": {
+        "moved": 2255,
+        "distance": 2255,
+        "ms": 0.327,
+        "feasible": true,
+        "maxMonths": 38
+      }
+    },
+    {
+      "seed": 582,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.367,
+        "feasible": true,
+        "maxMonths": 110
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.127,
+        "feasible": true,
+        "maxMonths": 110
+      },
+      "first": {
+        "moved": 33741,
+        "distance": 159156,
+        "ms": 0.088,
+        "feasible": true,
+        "maxMonths": 110
+      }
+    },
+    {
+      "seed": 583,
+      "months": 48,
+      "first": {
+        "moved": 32490,
+        "distance": 108346,
+        "ms": 0.103,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "near": {
+        "moved": 2794,
+        "distance": 2794,
+        "ms": 0.167,
+        "feasible": true,
+        "maxMonths": 94
+      },
+      "optimal": {
+        "moved": 1683,
+        "distance": 1683,
+        "ms": 0.291,
+        "feasible": true,
+        "maxMonths": 94
+      }
+    },
+    {
+      "seed": 584,
+      "months": 12,
+      "optimal": {
+        "moved": 777,
+        "distance": 777,
+        "ms": 0.758,
+        "feasible": true,
+        "maxMonths": 117
+      },
+      "near": {
+        "moved": 1088,
+        "distance": 1088,
+        "ms": 0.157,
+        "feasible": true,
+        "maxMonths": 117
+      },
+      "first": {
+        "moved": 33437,
+        "distance": 222859,
+        "ms": 0.087,
+        "feasible": true,
+        "maxMonths": 117
+      }
+    },
+    {
+      "seed": 585,
+      "months": 24,
+      "first": {
+        "ms": 0.072,
+        "feasible": false,
+        "maxMonths": 14
+      },
+      "near": {
+        "ms": 0.059,
+        "feasible": false,
+        "maxMonths": 14
+      },
+      "optimal": {
+        "ms": 0.059,
+        "feasible": false,
+        "maxMonths": 14
+      }
+    },
+    {
+      "seed": 586,
+      "months": 36,
+      "optimal": {
+        "moved": 4129,
+        "distance": 4129,
+        "ms": 0.337,
+        "feasible": true,
+        "maxMonths": 41
+      },
+      "near": {
+        "moved": 6501,
+        "distance": 6501,
+        "ms": 0.149,
+        "feasible": true,
+        "maxMonths": 41
+      },
+      "first": {
+        "moved": 16591,
+        "distance": 16591,
+        "ms": 0.145,
+        "feasible": true,
+        "maxMonths": 41
+      }
+    },
+    {
+      "seed": 587,
+      "months": 48,
+      "first": {
+        "moved": 27268,
+        "distance": 38958,
+        "ms": 0.16,
+        "feasible": true,
+        "maxMonths": 64
+      },
+      "near": {
+        "moved": 6010,
+        "distance": 6010,
+        "ms": 0.191,
+        "feasible": true,
+        "maxMonths": 64
+      },
+      "optimal": {
+        "moved": 3934,
+        "distance": 3934,
+        "ms": 0.433,
+        "feasible": true,
+        "maxMonths": 64
+      }
+    },
+    {
+      "seed": 588,
+      "months": 12,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 1.163,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.088,
+        "feasible": true,
+        "maxMonths": 108
+      },
+      "first": {
+        "moved": 33285,
+        "distance": 206970,
+        "ms": 0.094,
+        "feasible": true,
+        "maxMonths": 108
+      }
+    },
+    {
+      "seed": 589,
+      "months": 24,
+      "first": {
+        "moved": 34382,
+        "distance": 219119,
+        "ms": 0.106,
+        "feasible": true,
+        "maxMonths": 128
+      },
+      "near": {
+        "moved": 1657,
+        "distance": 1657,
+        "ms": 0.084,
+        "feasible": true,
+        "maxMonths": 128
+      },
+      "optimal": {
+        "moved": 1087,
+        "distance": 1087,
+        "ms": 0.593,
+        "feasible": true,
+        "maxMonths": 128
+      }
+    },
+    {
+      "seed": 590,
+      "months": 36,
+      "optimal": {
+        "ms": 0.076,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "near": {
+        "ms": 0.064,
+        "feasible": false,
+        "maxMonths": 11
+      },
+      "first": {
+        "ms": 0.061,
+        "feasible": false,
+        "maxMonths": 11
+      }
+    },
+    {
+      "seed": 591,
+      "months": 48,
+      "first": {
+        "ms": 0.071,
+        "feasible": false,
+        "maxMonths": 42
+      },
+      "near": {
+        "ms": 0.063,
+        "feasible": false,
+        "maxMonths": 42
+      },
+      "optimal": {
+        "ms": 0.059,
+        "feasible": false,
+        "maxMonths": 42
+      }
+    },
+    {
+      "seed": 592,
+      "months": 12,
+      "optimal": {
+        "moved": 1342,
+        "distance": 1342,
+        "ms": 0.307,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "near": {
+        "moved": 2130,
+        "distance": 2130,
+        "ms": 0.081,
+        "feasible": true,
+        "maxMonths": 66
+      },
+      "first": {
+        "moved": 33401,
+        "distance": 139512,
+        "ms": 0.144,
+        "feasible": true,
+        "maxMonths": 66
+      }
+    },
+    {
+      "seed": 593,
+      "months": 24,
+      "first": {
+        "moved": 33700,
+        "distance": 165964,
+        "ms": 0.15,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "near": {
+        "moved": 1956,
+        "distance": 1956,
+        "ms": 0.084,
+        "feasible": true,
+        "maxMonths": 93
+      },
+      "optimal": {
+        "moved": 1267,
+        "distance": 1267,
+        "ms": 0.302,
+        "feasible": true,
+        "maxMonths": 93
+      }
+    },
+    {
+      "seed": 594,
+      "months": 36,
+      "optimal": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.318,
+        "feasible": true,
+        "maxMonths": 104
+      },
+      "near": {
+        "moved": 0,
+        "distance": 0,
+        "ms": 0.084,
+        "feasible": true,
+        "maxMonths": 104
+      },
+      "first": {
+        "moved": 33036,
+        "distance": 152397,
+        "ms": 0.089,
+        "feasible": true,
+        "maxMonths": 104
+      }
+    },
+    {
+      "seed": 595,
+      "months": 48,
+      "first": {
+        "ms": 0.078,
+        "feasible": false,
+        "maxMonths": 12
+      },
+      "near": {
+        "ms": 0.099,
+        "feasible": false,
+        "maxMonths": 12
+      },
+      "optimal": {
+        "ms": 0.147,
+        "feasible": false,
+        "maxMonths": 12
+      }
+    },
+    {
+      "seed": 596,
+      "months": 12,
+      "optimal": {
+        "moved": 2006,
+        "distance": 2006,
+        "ms": 0.391,
+        "feasible": true,
+        "maxMonths": 40
+      },
+      "near": {
+        "moved": 3479,
+        "distance": 3479,
+        "ms": 0.087,
+        "feasible": true,
+        "maxMonths": 40
+      },
+      "first": {
+        "moved": 32177,
+        "distance": 79496,
+        "ms": 0.496,
+        "feasible": true,
+        "maxMonths": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "seed": 20261227,
+  "cases": 2048,
+  "coverage": {
+    "alreadyFits": 570,
+    "distanceDecisive": 46,
+    "feasible": 1187,
+    "feasibleThroughCap": 459,
+    "finiteHorizonBelowCap": 1195,
+    "infeasible": 861,
+    "infeasibleAtZero": 394,
+    "layoutsEnumerated": 96113,
+    "multipleOptima": 7,
+    "recoverableByRelaxing": 370,
+    "transfersReplayed": 1022
+  }
+}
