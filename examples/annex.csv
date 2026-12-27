@@ -1,0 +1,31 @@
+shelf,A1,900,870
+run,QA 01,190,10
+run,QA 12,160,12
+run,QA 24,145,8
+shelf,A2,900,870
+run,QA 36,200,14
+run,QA 48,180,10
+run,QA 60,235,14
+run,QA 72,190,15
+shelf,A3,900,870
+run,QA 84,160,9
+run,QB 10,180,18
+run,QB 25,220,18
+shelf,A4,900,0
+run,QB 40,165,13
+run,QB 52,220,12
+run,QB 64,180,10
+shelf,B1,900,865
+run,QB 76,140,8
+run,QB 88,210,14
+run,QC 10,225,13
+shelf,B2,900,865
+run,QC 24,190,10
+run,QC 36,240,9
+run,QC 48,215,15
+shelf,B3,900,865
+run,QC 60,170,20
+run,QC 72,160,13
+shelf,B4,900,865
+run,QC 84,215,12
+run,QC 96,215,10
